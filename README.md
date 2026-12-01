@@ -12,7 +12,7 @@
 --- 
 
 ### 🛠️ Tech Stack & Skills
-
+ 
 | Area | Technologies & Tools |
 | :--- | :--- |
 | **Languages** | Python, C++, Java, SQL, R, Embedded C |
