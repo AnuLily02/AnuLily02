@@ -4,7 +4,7 @@
 </p>
 
 # Hi, I'm Anupama! 👋
-### Aspiring AI & Robotics Engineer | AI, ML, Data Analytics & Autonomous Systems
+### Aspiring AI & Robotics Engineer | AI, ML, DL & Autonomous Systems
 
 - 🤖 **About Me:** Passionate about combining Artificial Intelligence, Machine Learning, Data Analytics, and Robotics to build intelligent, real-world systems.
 - 🔭 **Current Focus:** Deep Learning, Autonomous Navigation, ROS 2, and Data-Driven Robotics.
